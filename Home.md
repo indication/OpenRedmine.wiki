@@ -12,5 +12,11 @@ This app is designed(in progress) to following  purpose.
 * Once use Redmine, the user can not go back again(this purpose is not for this app)
 * User can verify and modify the source codes because mostly apps are developed in close source
 
+# Major mile-stones
+
+This stones could be painted rice cake.
+* v1.x - alpha - view issues and related fields
+* v2.x - gamma - modify issue status
+* v3.x - beta - schedule planning
 
 [[Screenshots]]
