@@ -16,7 +16,8 @@ This app is designed(in progress) to following  purpose.
 
 This stones could be painted rice cake.
 * v1.x - alpha - view issues and related fields
-* v2.x - gamma - modify issue status
-* v3.x - beta - schedule planning
+* v2.x - beta - modify issue status
+* v3.x - chi - enhance blockdiag
+* v4.x - delta - schedule planning
 
 [[Screenshots]]
