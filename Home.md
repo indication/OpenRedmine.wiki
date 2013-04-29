@@ -21,4 +21,9 @@ This stones could be painted rice cake.
 * v3.x - chi - enhance blockdiag
 * v4.x - delta - schedule planning
 
+# Features
+
+* [[Connection]]
+* [[Issue]]
+
 [[Screenshots]]
