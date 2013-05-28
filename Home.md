@@ -15,11 +15,12 @@ This app is designed(in progress) to following  purpose.
 
 # Major mile-stones
 
-This stones could be painted rice cake.
+This stones could be pie in the sky.
 * v1.x - alpha - view issues and related fields
 * v2.x - beta - modify issue status
-* v3.x - chi - enhance blockdiag
-* v4.x - delta - schedule planning
+* v3.x - chi - schedule planning
+* v4.x - delta - time management
+* v5.x - epsilon - graph
 
 # Features
 
