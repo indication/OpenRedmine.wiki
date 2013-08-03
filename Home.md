@@ -15,7 +15,7 @@ This app is designed(in progress) to following  purpose.
 
 # Major mile-stones
 
-This stones could be pie in the sky.
+These stones could be pie in the sky.
 * v1.x - alpha - view issues and related fields
 * v2.x - beta - modify issue status
 * v3.x - gamma - schedule planning
