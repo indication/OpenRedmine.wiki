@@ -27,5 +27,11 @@ These stones could be pie in the sky.
 
 * [[Connection]]
 * [[Issue]]
+* [[Screenshots]]
 
-[[Screenshots]]
+# Branches and build status
+
+* [![Build Status](https://travis-ci.org/indication/OpenRedmine.png?branch=master)](https://travis-ci.org/indication/OpenRedmine) - master
+* [![Build Status](https://travis-ci.org/indication/OpenRedmine.png?branch=development)](https://travis-ci.org/indication/OpenRedmine) - development
+
+Other branches are under development branch that would be removed by feature release.
