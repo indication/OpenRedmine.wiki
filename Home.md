@@ -35,3 +35,14 @@ These stones could be pie in the sky.
 * [![Build Status](https://travis-ci.org/indication/OpenRedmine.png?branch=development)](https://travis-ci.org/indication/OpenRedmine) - development
 
 Other branches are under development branch that would be removed by feature release.
+
+# Translation statistics
+
+Powered by [![openredmine » strings.xml](https://ds0k0en9abmn1.cloudfront.net/static/charts/images/tx-logo-micro.646b0065fce6.png)](https://www.transifex.com/)
+
+#### strings.xml
+[![strings.xml](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/)
+#### strings_splash.xml
+[![strings_splash.xml](https://www.transifex.com/projects/p/openredmine/resource/strings_splashxml/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/strings_splashxml/)
+#### strings_themes.xml
+[![strings_themes.xml](https://www.transifex.com/projects/p/openredmine/resource/strings_themesxml/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/strings_themesxml/)
