@@ -40,6 +40,8 @@ Other branches are under development branch that would be removed by feature rel
 
 Powered by [![openredmine » strings.xml](https://ds0k0en9abmn1.cloudfront.net/static/charts/images/tx-logo-micro.646b0065fce6.png)](https://www.transifex.com/)
 
+[Transifex Project Page](https://www.transifex.com/projects/p/openredmine/)
+
 #### strings.xml
 [![strings.xml](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/)
 #### strings_splash.xml
