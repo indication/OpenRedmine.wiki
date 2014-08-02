@@ -28,6 +28,7 @@ These stones could be pie in the sky.
 * [[Connection]]
 * [[Issue]]
 * [[Screenshots]]
+* [[Note]] - developper's note
 
 # Branches and build status
 
