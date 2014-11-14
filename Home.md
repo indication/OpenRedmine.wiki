@@ -43,9 +43,19 @@ Powered by [![openredmine » strings.xml](https://ds0k0en9abmn1.cloudfront.net/s
 
 [Transifex Project Page](https://www.transifex.com/projects/p/openredmine/)
 
+### Resources
+
 #### strings.xml
 [![strings.xml](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/stringsxml-49/)
 #### strings_splash.xml
 [![strings_splash.xml](https://www.transifex.com/projects/p/openredmine/resource/strings_splashxml/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/strings_splashxml/)
 #### strings_themes.xml
 [![strings_themes.xml](https://www.transifex.com/projects/p/openredmine/resource/strings_themesxml/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/strings_themesxml/)
+
+### Descriptions
+
+
+#### store.md
+[![store.md](https://www.transifex.com/projects/p/openredmine/resource/storemd/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/storemd/)
+#### version.md
+[![version.md](https://www.transifex.com/projects/p/openredmine/resource/versionmd/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/versionmd/)
