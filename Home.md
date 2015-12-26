@@ -59,3 +59,11 @@ Powered by [![openredmine » strings.xml](https://ds0k0en9abmn1.cloudfront.net/s
 [![store.md](https://www.transifex.com/projects/p/openredmine/resource/storemd/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/storemd/)
 #### version.md
 [![version.md](https://www.transifex.com/projects/p/openredmine/resource/versionmd/chart/image_png)](https://www.transifex.com/projects/p/openredmine/resource/versionmd/)
+
+
+
+# External resources
+
+- [Production release](https://play.google.com/store/apps/details?id=jp.redmine.redmineclient)
+- [Beta release](https://play.google.com/apps/testing/jp.redmine.redmineclient)
+- [f-droid](https://f-droid.org/wiki/page/jp.redmine.redmineclient)
