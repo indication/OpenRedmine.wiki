@@ -193,7 +193,7 @@
   <td>0..1</td>
   <td>tag</td>
   <td>include=relations to visible</td>
-  <td>3.4.0</td>
+  <td>1.3.0</td>
 </tr>
 <tr>
   <td></td>
