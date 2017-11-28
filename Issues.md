@@ -1,5 +1,5 @@
 
-# Issues Schema
+# Schema
 
 <table>
 <tr>
