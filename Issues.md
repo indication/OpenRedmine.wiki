@@ -1,5 +1,5 @@
 
-# issues
+# Issues Schema
 
 <table>
 <tr>
@@ -204,3 +204,11 @@
   <td>1.3.0</td>
 </tr>
 </table>
+
+# Request URI
+
+`/issues.xml`
+
+# Parameters
+
+TODO
