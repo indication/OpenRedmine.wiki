@@ -27,6 +27,7 @@ These stones could be pie in the sky.
 
 * [[Connection]]
 * [[Issue]]
+* [[Redmine API]]
 * [[Screenshots]]
 * [[Note]] - developper's note
 
